@@ -269,7 +269,14 @@ The files in `reference-exports/` correspond to an earlier integrated-board revi
 
 ## Authors
 
-**Aleksandar Nikolić** · **Rade Jevtović**
+This project was developed as a collaborative academic engineering project.
+
+- [Aleksandar Nikolić](https://github.com/coaa-n)
+- [Rade Jevtović](https://github.com/Rade0050)
+
+**Mentor:** Marjan Urekar
+
+Faculty of Technical Sciences, University of Novi Sad
 
 Design of Industrial Devices and Measurement Systems 1  
 Faculty of Technical Sciences, University of Novi Sad  
